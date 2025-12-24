@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registration Form | Portfolio</title>
+  <link rel="stylesheet" href="registration.css">
+</head>
+<body>
+
+<header class="navbar">
+  <h1>Registration</h1>
+  <nav>
+   <a href="index.html">← Back to Assignments</a>
+  </nav>
+</header>
+
+<section class="registration-container">
+  <h2>Create Your Account</h2>
+  <p>Fill in the form below to register. All fields are required.</p>
+
+  <form class="registration-form" action="#" method="post">
+    
+    <label for="fullname">Full Name:</label>
+    <input type="text" id="fullname" name="fullname" placeholder="Your full name" required>
+
+    <label for="matricno">Matric Number:</label>
+    <input type="text" id="matricno" name="matricno" placeholder="FUO/24/CSI/XXXXX" required>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" placeholder="example@email.com" required>
+
+    <label for="phone">Phone Number:</label>
+    <input type="tel" id="phone" name="phone" placeholder="+234XXXXXXXXXX" required>
+
+    <label for="department">Department:</label>
+    <select id="department" name="department" required>
+      <option value="">--Select Department--</option>
+      <option value="Computer Science">Computer Science</option>
+      <option value="Informatics">Informatics</option>
+      <option value="Other">Other</option>
+    </select>
+
+    <label for="password">Password:</label>
+    <input type="password" id="password" name="password" placeholder="Create a password" required>
+
+    <label for="confirm-password">Confirm Password:</label>
+    <input type="password" id="confirm-password" name="confirm-password" placeholder="Re-enter your password" required>
+
+    <button type="submit">Register</button>
+  </form>
+</section>
+
+</body>
+</html>

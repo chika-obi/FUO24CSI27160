@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feedback Form | Portfolio</title>
+  <link rel="stylesheet" href="feedback.css">
+</head>
+<body>
+
+<header class="navbar">
+  <h1>Feedback</h1>
+  <nav>
+
+     <a href="index.html">← Back to Assignments</a>
+  </nav>
+</header>
+
+<section class="feedback-container">
+  <h2>We Value Your Feedback</h2>
+  <p>Please fill in the form below to send us your feedback.</p>
+
+  <form class="feedback-form" action="#" method="post">
+    
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" placeholder="Your full name" required>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" placeholder="Your email" required>
+
+    <label for="rating">Rating:</label>
+    <select id="rating" name="rating" required>
+      <option value="">--Select Rating--</option>
+      <option value="Excellent">Excellent</option>
+      <option value="Good">Good</option>
+      <option value="Average">Average</option>
+      <option value="Poor">Poor</option>
+    </select>
+
+    <label for="message">Feedback Message:</label>
+    <textarea id="message" name="message" rows="5" placeholder="Write your feedback here..." required></textarea>
+
+    <button type="submit">Submit Feedback</button>
+  </form>
+</section>
+
+</body>
+</html>
